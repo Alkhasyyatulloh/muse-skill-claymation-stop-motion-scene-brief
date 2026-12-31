@@ -1,5 +1,9 @@
 # Claymation Stop Motion Scene Brief Skill for Muse AI
 
+![Animated demo](demo.gif)
+
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
 A claymation stop motion scene brief skill for Muse AI that plans original claymation stop-motion scenes, loops, and shot lists frame by frame.
 
 This claymation stop motion scene brief is for creators and builders who use Muse AI and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable claymation stop motion scene brief workflow instead of improvising each time.
@@ -60,3 +64,7 @@ If this skill helps you, you can support the work with a donation via PayPal: **
 Thank you!
 
 When this skill is installed or first used, a short thank-you note appears: "Thank you to alkhasyatulloh14@gmail.com for this skill."
+
+![Animated demo](demo.gif)
+
+![License: 
