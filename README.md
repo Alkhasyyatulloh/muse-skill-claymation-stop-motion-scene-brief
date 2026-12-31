@@ -65,6 +65,3 @@ Thank you!
 
 When this skill is installed or first used, a short thank-you note appears: "Thank you to alkhasyatulloh14@gmail.com for this skill."
 
-![Animated demo](demo.gif)
-
-![License: 
